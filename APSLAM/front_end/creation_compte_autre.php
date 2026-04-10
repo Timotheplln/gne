@@ -1,6 +1,7 @@
 <?php 
 // Inclusion du fichier de connexion à la base de données
 require ('..\back_end\connexion_admin.php');
+// WATASHI WA CLEAN IT UP
 ?>
 <html>
         <head>
